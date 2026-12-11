@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "repo",
+    "repo": "AlphaXT38G/notes-engine"
+  },
+  "sections": [
+    "overview",
+    "contributors",
+    "activity",
+    "pull-requests",
+    "issues",
+    "code",
+    "routes"
+  ],
+  "settings": {
+    "timezone": "zurich"
+  }
+}
