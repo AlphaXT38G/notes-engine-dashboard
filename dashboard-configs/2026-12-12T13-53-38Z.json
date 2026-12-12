@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "AlphaXT38G/notes_ba5",
+      "AlphaXT38G/notes-engine",
+      "AlphaXT38G/quiz-engine",
+      "AlphaXT38G/notes-musics"
+    ]
+  },
+  "sections": [
+    "projects",
+    "contributors",
+    "activity",
+    "pull-requests",
+    "issues",
+    "code",
+    "trends"
+  ],
+  "settings": {
+    "timezone": "Europe/Paris",
+    "account": "AlphaXT38G"
+  }
+}
